@@ -1,0 +1,75 @@
+/* [project]/app/styles/Header.module.css [app-client] (css) */
+.Header-module__TUliIq__header {
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 8px;
+  display: flex;
+}
+
+.Header-module__TUliIq__titleGroup {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.Header-module__TUliIq__eyebrow {
+  letter-spacing: .18em;
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.Header-module__TUliIq__title {
+  color: var(--text-bright);
+  letter-spacing: -1.5px;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.Header-module__TUliIq__dot {
+  color: var(--accent);
+  margin-left: 2px;
+}
+
+.Header-module__TUliIq__stats {
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 6px;
+  display: flex;
+}
+
+.Header-module__TUliIq__stat {
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  display: flex;
+}
+
+.Header-module__TUliIq__statNumber {
+  color: var(--text-bright);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.Header-module__TUliIq__statNumberDone {
+  color: var(--green);
+}
+
+.Header-module__TUliIq__statLabel {
+  letter-spacing: .1em;
+  color: var(--mid);
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.Header-module__TUliIq__divider {
+  background: var(--surface);
+  width: 1px;
+  height: 36px;
+}
+
+/*# sourceMappingURL=app_styles_Header_module_css_1igg3k2._.single.css.map*/

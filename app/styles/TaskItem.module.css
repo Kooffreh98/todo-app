@@ -1,0 +1,108 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  opacity: 1;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.35s, background 0.35s, border-color 0.35s, box-shadow 0.35s;
+}
+
+.item.completed {
+  background: var(--surface-dim);
+  border-color: var(--border-dim);
+  opacity: 0.75;
+  box-shadow: none;
+}
+
+.item:hover .deleteBtn {
+  opacity: 1;
+}
+
+/* Priority bar */
+.priorityBar {
+  width: 3px;
+  height: 32px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  transition: background 0.35s, box-shadow 0.35s;
+}
+
+.priorityBar.high   { background: var(--red);    box-shadow: 0 0 6px rgba(248,113,113,0.4); }
+.priorityBar.medium { background: var(--yellow);  box-shadow: 0 0 6px rgba(251,191,36,0.4); }
+.priorityBar.low    { background: var(--green);   box-shadow: 0 0 6px rgba(52,211,153,0.4); }
+
+.priorityBar.priorityDone {
+  background: var(--muted);
+  box-shadow: none;
+}
+
+/* Checkbox */
+.checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  border: 2px solid var(--muted);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s;
+  padding: 0;
+}
+
+.checkbox:hover {
+  transform: scale(1.1);
+}
+
+.checkbox.checked {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+.checkbox.pulse {
+  animation: pulse 0.35s ease;
+}
+
+/* Task text */
+.text {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.4;
+  transition: color 0.35s, text-decoration 0.35s;
+}
+
+.text.textDone {
+  text-decoration: line-through;
+  color: var(--subtle);
+}
+
+/* Delete button */
+.deleteBtn {
+  background: none;
+  border: none;
+  color: var(--muted);
+  opacity: 0;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.deleteBtn:hover {
+  color: var(--red);
+}

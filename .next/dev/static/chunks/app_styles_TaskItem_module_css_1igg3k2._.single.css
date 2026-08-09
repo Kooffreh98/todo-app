@@ -1,0 +1,126 @@
+/* [project]/app/styles/TaskItem.module.css [app-client] (css) */
+.TaskItem-module__cvyZ8a__item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  opacity: 1;
+  border-radius: 14px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  transition: opacity .35s, background .35s, border-color .35s, box-shadow .35s;
+  display: flex;
+  box-shadow: 0 2px 12px #0003;
+}
+
+.TaskItem-module__cvyZ8a__item.TaskItem-module__cvyZ8a__completed {
+  background: var(--surface-dim);
+  border-color: var(--border-dim);
+  opacity: .75;
+  box-shadow: none;
+}
+
+.TaskItem-module__cvyZ8a__item:hover .TaskItem-module__cvyZ8a__deleteBtn {
+  opacity: 1;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar {
+  border-radius: 2px;
+  flex-shrink: 0;
+  width: 3px;
+  height: 32px;
+  transition: background .35s, box-shadow .35s;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__high {
+  background: var(--red);
+  box-shadow: 0 0 6px #f8717166;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__medium {
+  background: var(--yellow);
+  box-shadow: 0 0 6px #fbbf2466;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__low {
+  background: var(--green);
+  box-shadow: 0 0 6px #34d39966;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__priorityDone {
+  background: var(--muted);
+  box-shadow: none;
+}
+
+.TaskItem-module__cvyZ8a__checkbox {
+  border: 2px solid var(--muted);
+  color: #fff;
+  background: none;
+  border-radius: 7px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  transition: background .3s, border-color .3s, transform .3s;
+  display: flex;
+}
+
+.TaskItem-module__cvyZ8a__checkbox:hover {
+  transform: scale(1.1);
+}
+
+.TaskItem-module__cvyZ8a__checkbox.TaskItem-module__cvyZ8a__checked {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+@keyframes TaskItem-module__cvyZ8a__pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.18);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.TaskItem-module__cvyZ8a__checkbox.TaskItem-module__cvyZ8a__pulse {
+  animation: .35s TaskItem-module__cvyZ8a__pulse;
+}
+
+.TaskItem-module__cvyZ8a__text {
+  color: var(--text);
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: color .35s, -webkit-text-decoration .35s, text-decoration .35s;
+}
+
+.TaskItem-module__cvyZ8a__text.TaskItem-module__cvyZ8a__textDone {
+  color: var(--subtle);
+  text-decoration: line-through;
+}
+
+.TaskItem-module__cvyZ8a__deleteBtn {
+  color: var(--muted);
+  opacity: 0;
+  background: none;
+  border: none;
+  border-radius: 6px;
+  align-items: center;
+  padding: 6px;
+  transition: opacity .2s, color .2s;
+  display: flex;
+}
+
+.TaskItem-module__cvyZ8a__deleteBtn:hover {
+  color: var(--red);
+}
+
+/*# sourceMappingURL=app_styles_TaskItem_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,456 @@
+/* [project]/app/styles/TaskInput.module.css [app-client] (css) */
+.TaskInput-module__NzVtvW__section {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.TaskInput-module__NzVtvW__inputWrapper {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 4px 4px 20px;
+  transition: border-color .2s;
+  display: flex;
+  box-shadow: 0 4px 24px #7c3aed14;
+}
+
+.TaskInput-module__NzVtvW__inputWrapper:focus-within {
+  border-color: var(--accent);
+}
+
+.TaskInput-module__NzVtvW__priorityDots {
+  flex-shrink: 0;
+  gap: 6px;
+  display: flex;
+}
+
+.TaskInput-module__NzVtvW__dot {
+  opacity: .25;
+  cursor: pointer;
+  border: none;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  transition: opacity .2s, transform .15s, box-shadow .2s;
+}
+
+.TaskInput-module__NzVtvW__dot:hover {
+  opacity: .6;
+  transform: scale(1.3);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__active {
+  opacity: 1;
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__high {
+  background: var(--red);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__medium {
+  background: var(--yellow);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__low {
+  background: var(--green);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__high.TaskInput-module__NzVtvW__active {
+  box-shadow: 0 0 8px var(--red);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__medium.TaskInput-module__NzVtvW__active {
+  box-shadow: 0 0 8px var(--yellow);
+}
+
+.TaskInput-module__NzVtvW__dot.TaskInput-module__NzVtvW__low.TaskInput-module__NzVtvW__active {
+  box-shadow: 0 0 8px var(--green);
+}
+
+.TaskInput-module__NzVtvW__input {
+  color: var(--text-bright);
+  font-size: 15px;
+  font-weight: 500;
+  font-family: var(--font);
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 12px 0;
+}
+
+.TaskInput-module__NzVtvW__input::placeholder {
+  color: var(--subtle);
+}
+
+.TaskInput-module__NzVtvW__addButton {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  transition: background .2s, transform .15s;
+  display: flex;
+}
+
+.TaskInput-module__NzVtvW__addButton:hover {
+  background: var(--accent-dark);
+  transform: scale(1.04);
+}
+
+.TaskInput-module__NzVtvW__addButton:active {
+  transform: scale(.97);
+}
+
+.TaskInput-module__NzVtvW__legend {
+  align-items: center;
+  gap: 16px;
+  padding-left: 4px;
+  display: flex;
+}
+
+.TaskInput-module__NzVtvW__legendItem {
+  align-items: center;
+  gap: 5px;
+  display: flex;
+}
+
+.TaskInput-module__NzVtvW__legendDot {
+  border-radius: 50%;
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+}
+
+.TaskInput-module__NzVtvW__legendDot.TaskInput-module__NzVtvW__high {
+  background: var(--red);
+}
+
+.TaskInput-module__NzVtvW__legendDot.TaskInput-module__NzVtvW__medium {
+  background: var(--yellow);
+}
+
+.TaskInput-module__NzVtvW__legendDot.TaskInput-module__NzVtvW__low {
+  background: var(--green);
+}
+
+.TaskInput-module__NzVtvW__legendLabel {
+  color: var(--subtle);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.TaskInput-module__NzVtvW__legendHint {
+  color: var(--muted);
+  margin-left: 4px;
+  font-size: 11px;
+}
+
+/* [project]/app/styles/FilterTabs.module.css [app-client] (css) */
+.FilterTabs-module__2zc-qa__nav {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  gap: 4px;
+  padding: 4px;
+  display: flex;
+}
+
+.FilterTabs-module__2zc-qa__tab {
+  color: var(--mid);
+  background: none;
+  border: none;
+  border-radius: 9px;
+  flex: 1;
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .2s, color .2s, box-shadow .2s;
+}
+
+.FilterTabs-module__2zc-qa__tab:hover {
+  color: #a78bfa;
+}
+
+.FilterTabs-module__2zc-qa__tab.FilterTabs-module__2zc-qa__active {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+/* [project]/app/styles/TaskItem.module.css [app-client] (css) */
+.TaskItem-module__cvyZ8a__item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  opacity: 1;
+  border-radius: 14px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  transition: opacity .35s, background .35s, border-color .35s, box-shadow .35s;
+  display: flex;
+  box-shadow: 0 2px 12px #0003;
+}
+
+.TaskItem-module__cvyZ8a__item.TaskItem-module__cvyZ8a__completed {
+  background: var(--surface-dim);
+  border-color: var(--border-dim);
+  opacity: .75;
+  box-shadow: none;
+}
+
+.TaskItem-module__cvyZ8a__item:hover .TaskItem-module__cvyZ8a__deleteBtn {
+  opacity: 1;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar {
+  border-radius: 2px;
+  flex-shrink: 0;
+  width: 3px;
+  height: 32px;
+  transition: background .35s, box-shadow .35s;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__high {
+  background: var(--red);
+  box-shadow: 0 0 6px #f8717166;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__medium {
+  background: var(--yellow);
+  box-shadow: 0 0 6px #fbbf2466;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__low {
+  background: var(--green);
+  box-shadow: 0 0 6px #34d39966;
+}
+
+.TaskItem-module__cvyZ8a__priorityBar.TaskItem-module__cvyZ8a__priorityDone {
+  background: var(--muted);
+  box-shadow: none;
+}
+
+.TaskItem-module__cvyZ8a__checkbox {
+  border: 2px solid var(--muted);
+  color: #fff;
+  background: none;
+  border-radius: 7px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  transition: background .3s, border-color .3s, transform .3s;
+  display: flex;
+}
+
+.TaskItem-module__cvyZ8a__checkbox:hover {
+  transform: scale(1.1);
+}
+
+.TaskItem-module__cvyZ8a__checkbox.TaskItem-module__cvyZ8a__checked {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+@keyframes TaskItem-module__cvyZ8a__pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.18);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.TaskItem-module__cvyZ8a__checkbox.TaskItem-module__cvyZ8a__pulse {
+  animation: .35s TaskItem-module__cvyZ8a__pulse;
+}
+
+.TaskItem-module__cvyZ8a__text {
+  color: var(--text);
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: color .35s, -webkit-text-decoration .35s, text-decoration .35s;
+}
+
+.TaskItem-module__cvyZ8a__text.TaskItem-module__cvyZ8a__textDone {
+  color: var(--subtle);
+  text-decoration: line-through;
+}
+
+.TaskItem-module__cvyZ8a__deleteBtn {
+  color: var(--muted);
+  opacity: 0;
+  background: none;
+  border: none;
+  border-radius: 6px;
+  align-items: center;
+  padding: 6px;
+  transition: opacity .2s, color .2s;
+  display: flex;
+}
+
+.TaskItem-module__cvyZ8a__deleteBtn:hover {
+  color: var(--red);
+}
+
+/* [project]/app/styles/TaskList.module.css [app-client] (css) */
+.TaskList-module__GQiSdq__listWrapper, .TaskList-module__GQiSdq__list {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+
+.TaskList-module__GQiSdq__empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 60px 0;
+}
+
+.TaskList-module__GQiSdq__emptyIcon {
+  margin-bottom: 12px;
+  font-size: 40px;
+  display: block;
+}
+
+.TaskList-module__GQiSdq__emptyTitle {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.TaskList-module__GQiSdq__emptyHint {
+  color: var(--subtle);
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.TaskList-module__GQiSdq__footer {
+  justify-content: flex-end;
+  margin-top: 8px;
+  display: flex;
+}
+
+.TaskList-module__GQiSdq__clearBtn {
+  color: var(--subtle);
+  letter-spacing: .05em;
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .2s;
+}
+
+.TaskList-module__GQiSdq__clearBtn:hover {
+  color: var(--red);
+}
+
+/* [project]/app/styles/Header.module.css [app-client] (css) */
+.Header-module__TUliIq__header {
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 8px;
+  display: flex;
+}
+
+.Header-module__TUliIq__titleGroup {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.Header-module__TUliIq__eyebrow {
+  letter-spacing: .18em;
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.Header-module__TUliIq__title {
+  color: var(--text-bright);
+  letter-spacing: -1.5px;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.Header-module__TUliIq__dot {
+  color: var(--accent);
+  margin-left: 2px;
+}
+
+.Header-module__TUliIq__stats {
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 6px;
+  display: flex;
+}
+
+.Header-module__TUliIq__stat {
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  display: flex;
+}
+
+.Header-module__TUliIq__statNumber {
+  color: var(--text-bright);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.Header-module__TUliIq__statNumberDone {
+  color: var(--green);
+}
+
+.Header-module__TUliIq__statLabel {
+  letter-spacing: .1em;
+  color: var(--mid);
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.Header-module__TUliIq__divider {
+  background: var(--surface);
+  width: 1px;
+  height: 36px;
+}
+
+/* [project]/app/styles/TodoApp.module.css [app-client] (css) */
+.TodoApp-module__oyQ0TG__main {
+  justify-content: center;
+  min-height: 100vh;
+  padding-bottom: 60px;
+  display: flex;
+}
+
+.TodoApp-module__oyQ0TG__container {
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 560px;
+  padding: 52px 24px 0;
+  display: flex;
+}
+
+/*# sourceMappingURL=app_styles_182coth._.css.map*/

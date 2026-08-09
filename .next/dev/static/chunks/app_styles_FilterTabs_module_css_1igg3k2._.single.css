@@ -1,0 +1,33 @@
+/* [project]/app/styles/FilterTabs.module.css [app-client] (css) */
+.FilterTabs-module__2zc-qa__nav {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  gap: 4px;
+  padding: 4px;
+  display: flex;
+}
+
+.FilterTabs-module__2zc-qa__tab {
+  color: var(--mid);
+  background: none;
+  border: none;
+  border-radius: 9px;
+  flex: 1;
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .2s, color .2s, box-shadow .2s;
+}
+
+.FilterTabs-module__2zc-qa__tab:hover {
+  color: #a78bfa;
+}
+
+.FilterTabs-module__2zc-qa__tab.FilterTabs-module__2zc-qa__active {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+/*# sourceMappingURL=app_styles_FilterTabs_module_css_1igg3k2._.single.css.map*/

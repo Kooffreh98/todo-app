@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/styles/TaskList.module.css"],"sourcesContent":[".listWrapper {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n\n.list {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n\n.empty {\n  text-align: center;\n  padding: 60px 0;\n  color: var(--muted);\n}\n\n.emptyIcon {\n  display: block;\n  font-size: 40px;\n  margin-bottom: 12px;\n}\n\n.emptyTitle {\n  font-size: 15px;\n  font-weight: 600;\n  color: var(--muted);\n}\n\n.emptyHint {\n  font-size: 13px;\n  margin-top: 4px;\n  color: var(--subtle);\n}\n\n.footer {\n  display: flex;\n  justify-content: flex-end;\n  margin-top: 8px;\n}\n\n.clearBtn {\n  background: none;\n  border: none;\n  font-size: 12px;\n  font-weight: 600;\n  color: var(--subtle);\n  letter-spacing: 0.05em;\n  transition: color 0.2s;\n}\n\n.clearBtn:hover {\n  color: var(--red);\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAYA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA;;;;;;;;;;AAUA"}}]
+}

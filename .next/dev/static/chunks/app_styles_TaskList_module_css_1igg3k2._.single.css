@@ -1,0 +1,52 @@
+/* [project]/app/styles/TaskList.module.css [app-client] (css) */
+.TaskList-module__GQiSdq__listWrapper, .TaskList-module__GQiSdq__list {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+
+.TaskList-module__GQiSdq__empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 60px 0;
+}
+
+.TaskList-module__GQiSdq__emptyIcon {
+  margin-bottom: 12px;
+  font-size: 40px;
+  display: block;
+}
+
+.TaskList-module__GQiSdq__emptyTitle {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.TaskList-module__GQiSdq__emptyHint {
+  color: var(--subtle);
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.TaskList-module__GQiSdq__footer {
+  justify-content: flex-end;
+  margin-top: 8px;
+  display: flex;
+}
+
+.TaskList-module__GQiSdq__clearBtn {
+  color: var(--subtle);
+  letter-spacing: .05em;
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .2s;
+}
+
+.TaskList-module__GQiSdq__clearBtn:hover {
+  color: var(--red);
+}
+
+/*# sourceMappingURL=app_styles_TaskList_module_css_1igg3k2._.single.css.map*/

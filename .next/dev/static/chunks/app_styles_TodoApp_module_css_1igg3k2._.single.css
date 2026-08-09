@@ -1,0 +1,18 @@
+/* [project]/app/styles/TodoApp.module.css [app-client] (css) */
+.TodoApp-module__oyQ0TG__main {
+  justify-content: center;
+  min-height: 100vh;
+  padding-bottom: 60px;
+  display: flex;
+}
+
+.TodoApp-module__oyQ0TG__container {
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 560px;
+  padding: 52px 24px 0;
+  display: flex;
+}
+
+/*# sourceMappingURL=app_styles_TodoApp_module_css_1igg3k2._.single.css.map*/

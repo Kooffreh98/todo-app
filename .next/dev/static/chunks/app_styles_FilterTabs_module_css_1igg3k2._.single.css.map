@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/styles/FilterTabs.module.css"],"sourcesContent":[".nav {\n  display: flex;\n  gap: 4px;\n  background: var(--surface);\n  border: 1px solid var(--border);\n  border-radius: 12px;\n  padding: 4px;\n}\n\n.tab {\n  flex: 1;\n  border: none;\n  border-radius: 9px;\n  padding: 8px 0;\n  font-size: 13px;\n  font-weight: 600;\n  background: transparent;\n  color: var(--mid);\n  transition: background 0.2s, color 0.2s, box-shadow 0.2s;\n}\n\n.tab:hover {\n  color: #A78BFA;\n}\n\n.tab.active {\n  background: var(--accent);\n  color: #fff;\n  box-shadow: 0 2px 8px var(--accent-glow);\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;;;;;;;;AAYA;;;;AAIA"}}]
+}
